@@ -1,4 +1,3 @@
-# Installation
 To install Convertis for NodeJS you use NodeJS Package Manager (NPM) in your temrinal.
 
 `npm install convertis`
