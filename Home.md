@@ -7,4 +7,4 @@ Here you will get some cool convert functions like:
 * Temperature
 * Weight 
 
-More information if you navigate these links
+More information if you navigate the links to the right.
