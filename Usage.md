@@ -10,5 +10,6 @@ You can now access all the convert functions like this
 ```javascript
 c.degree(10,"C","Fahrenheit");
 c.weight(35, "ounces", "lb");
+c.measurements(10, "cm", "inches");
 ```
 
