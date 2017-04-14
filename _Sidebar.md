@@ -6,3 +6,5 @@
 [Usage](https://github.com/mmcarlsson/convertis/wiki/Usage)
 
 [Convert Functions](https://github.com/mmcarlsson/convertis/wiki/Convert-functions)
+
+[Testing](https://github.com/mmcarlsson/convertis/wiki/Testing)
