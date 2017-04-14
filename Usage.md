@@ -1,4 +1,4 @@
-To use Convertis in your NodeJS application you need to first install it.
+To use Convertis in your NodeJS application you need to first [Install](https://github.com/mmcarlsson/convertis/wiki/Installation) it.
 Then you require it in your code and create an instance of it.
 
 ```javascript
