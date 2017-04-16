@@ -32,9 +32,9 @@ Convert different types of measurements, like Millimeters, Centimeters, Meters, 
 
 Returns the converted number if it was successful, or an string error if something went wrong
 
-## Data sizes
+## Data size
 Convert different types of datatypes, like Bytes, Kilobytes, Megabytes, Terabytes, Petabytes, Exabytes, Zetabytes, Yottabytes
-### dataSizes(value, from, to)
+### dataSize(value, from, to)
 **value** - From what type of measurement, eg. B = Bytes, Kb = Kilobytes, Mb = Megabytes, Tb = Terabytes, PB = Petabytes, EB = Exabytes, ZB = Zetabytes, YB = Yottabytes
 
 **to** - From what type of measurement, eg. B = Bytes, Kb = Kilobytes, Mb = Megabytes, Tb = Terabytes, PB = Petabytes, EB = Exabytes, ZB = Zetabytes, YB = Yottabytes
