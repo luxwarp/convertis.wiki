@@ -31,3 +31,10 @@ Convert different types of measurements, like Millimeters, Centimeters, Meters, 
 **to** To what type of measurement, eg. Mm = Millimeters, Cm = Centimeters, M = Meters, In = Inches, Ft = Feets, Yd = Yards, Mi = Miles,
 
 Returns the converted number if it was successful, or an string error if something went wrong
+
+## Data sizes
+Convert different types of datatypes, like Bytes, Kilobytes, Megabytes, Terabytes, Petabytes, Exabytes, Zetabytes, Yottabytes
+### dataSizes(value, from, to)
+**value** - From what type of measurement, eg. B = Bytes, Kb = Kilobytes, Mb = Megabytes, Tb = Terabytes, PB = Petabytes, EB = Exabytes, ZB = Zetabytes, YB = Yottabytes
+
+**to** - From what type of measurement, eg. B = Bytes, Kb = Kilobytes, Mb = Megabytes, Tb = Terabytes, PB = Petabytes, EB = Exabytes, ZB = Zetabytes, YB = Yottabytes
