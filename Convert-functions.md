@@ -38,3 +38,15 @@ Convert different types of datatypes, like Bytes, Kilobytes, Megabytes, Terabyte
 **value** - From what type of measurement, eg. B = Bytes, Kb = Kilobytes, Mb = Megabytes, Tb = Terabytes, PB = Petabytes, EB = Exabytes, ZB = Zetabytes, YB = Yottabytes
 
 **to** - From what type of measurement, eg. B = Bytes, Kb = Kilobytes, Mb = Megabytes, Tb = Terabytes, PB = Petabytes, EB = Exabytes, ZB = Zetabytes, YB = Yottabytes
+
+Returns the converted number if it was successful, or an string error if something went wrong.
+## Time
+Convert different types of times, like Milliseconds, Seconds, Minutes, Hours
+### time(value, from, to)
+**value** is a number you want to convert
+
+**from** From what type of time, eg. S = Seconds, M = Minuts, H = Hours
+
+**to** To what type of time, eg. S = Seconds, M = Minuts, H = Hours
+
+Returns the converted number if it was successful, or an string error if something went wrong.
