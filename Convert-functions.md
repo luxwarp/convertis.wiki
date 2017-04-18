@@ -40,13 +40,26 @@ Convert different types of datatypes, like Bytes, Kilobytes, Megabytes, Terabyte
 **to** - From what type of data size, eg. B = Bytes, Kb = Kilobytes, Mb = Megabytes, Tb = Terabytes, PB = Petabytes, EB = Exabytes, ZB = Zetabytes, YB = Yottabytes
 
 Returns the converted number if it was successful, or an string error if something went wrong.
+
 ## Time
 Convert different types of times, like Milliseconds, Seconds, Minutes, Hours
+
 ### time(value, from, to)
 **value** is a number you want to convert
 
 **from** From what type of time, eg. MS = Milliseconds, S = Seconds, M = Minuts, H = Hours
 
 **to** To what type of time, eg. MS = Milliseconds, S = Seconds, M = Minuts, H = Hours
+
+Returns the converted number if it was successful, or an string error if something went wrong.
+
+## Volume 
+Convert different types of volume, like Millilitre, Centilitre, Decilitre, Litre.
+### volume(value, from, to)
+**value** is a number you want to convert
+
+**from** From what type of volume, eg. Ml = Millilitre, Cl = Centilitre, Dl = Decilitre, L = Litre.
+
+**to** To what type of volume, eg. Ml = Millilitre, Cl = Centilitre, Dl = Decilitre, L = Litre.
 
 Returns the converted number if it was successful, or an string error if something went wrong.
