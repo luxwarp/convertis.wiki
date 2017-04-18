@@ -8,6 +8,7 @@ Here you will get some cool convert functions like:
 * Weight (Grams, Kilograms, Tons, Pounds, Ounces)
 * Measurement (Millimeters, Centimeters, Meters, Kilometers, Inches, Feets, Yards, Miles)
 * DataSize (Bytes, Kilobytes, Megabytes, Terabytes, Petabytes, Exabytes, Zetabytes, Yottabytes)
-* Time (Milliseconds, Seconds, Minutes, Hours
+* Time (Milliseconds, Seconds, Minutes, Hours)
+* Volume (Millilitre, Centilitre, Decilitre, Litre)
 
 More information if you navigate the links to the right.
